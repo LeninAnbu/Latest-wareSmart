@@ -1,0 +1,2 @@
+D:/Anbu/WMS-Backup-Uma/ware_smart/android/app/.cxx/Debug/j5b4c336/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/Anbu/WMS-Backup-Uma/ware_smart/android/app/.cxx/Debug/j5b4c336/arm64-v8a/CMakeFiles/rebuild_cache.dir
